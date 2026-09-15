@@ -18,7 +18,7 @@ FULLNAME = "Vanessa Lasshofer"
 ROLE     = "Bali property adviser"
 
 # Paste the Google Apps Script /exec URL here once it is deployed.
-LEAD_ENDPOINT = ""
+LEAD_ENDPOINT = "https://script.google.com/macros/s/AKfycbzHsLJLhIZOhxUiXL-SsnbNPx1VerAFnI8cN3kl3nLilM4dm7dskYAFIW4YQeTfLI-g/exec"
 
 # Her business WhatsApp, digits only, no plus.
 LEAD_WHATSAPP = "447441340809"
