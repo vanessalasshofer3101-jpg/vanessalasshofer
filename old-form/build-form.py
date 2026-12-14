@@ -15,7 +15,7 @@ DOMAIN   = "vanessalasshofer.com"
 SITE_URL = f"https://{DOMAIN}"
 NAME     = "Vanessa"
 FULLNAME = "Vanessa Lasshofer"
-ROLE     = "Bali property adviser"
+ROLE     = "Bali property advisor"
 
 # Paste the Google Apps Script /exec URL here once it is deployed.
 LEAD_ENDPOINT = "https://script.google.com/macros/s/AKfycbzHsLJLhIZOhxUiXL-SsnbNPx1VerAFnI8cN3kl3nLilM4dm7dskYAFIW4YQeTfLI-g/exec"
@@ -142,7 +142,7 @@ def lead_page():
 <div class="ld-tick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5.5 5.5L20 7"/></svg></div>
 <h2>Thank you.</h2>
 <p>I will personally contact you, get to know what you're actually looking for, and see whether there's a Bali opportunity worth putting in front of you.</p>
-<p class="ld-sign">Kindly, {NAME}<span>BALI PROPERTY ADVISER</span></p>
+<p class="ld-sign">Kindly, {NAME}<span>BALI PROPERTY ADVISOR</span></p>
 <div id="ld-fallback" hidden><a href="#" target="_blank" rel="noopener">Message me on WhatsApp</a></div>
 </div>
 

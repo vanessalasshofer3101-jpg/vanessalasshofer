@@ -20,7 +20,7 @@ DOMAIN   = "vanessalasshofer.com"
 SITE_URL = f"https://{DOMAIN}"
 NAME     = "Vanessa"
 FULLNAME = "Vanessa Lasshofer"
-ROLE     = "Bali property adviser"
+ROLE     = "Bali property advisor"
 
 # Her Google Apps Script receiver (apps-script/Code.gs). It only ever appends a row to her sheet.
 LEAD_ENDPOINT = "https://script.google.com/macros/s/AKfycbzHsLJLhIZOhxUiXL-SsnbNPx1VerAFnI8cN3kl3nLilM4dm7dskYAFIW4YQeTfLI-g/exec"
@@ -33,7 +33,7 @@ TOKEN = "k9v3x7"
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "docs")
-V = "3"     # raise when links.css or links.js change, so phones fetch the new one
+V = "4"     # raise when links.css or links.js change, so phones fetch the new one
 
 # key: (title, name on the small cover, cover photo, file, line on the big card)
 GUIDES = {
@@ -116,7 +116,7 @@ def link_page():
     cfg = json.dumps({"endpoint": LEAD_ENDPOINT, "wa": LEAD_WHATSAPP, "base": f"/g/{TOKEN}/",
                       "guides": {k: {"t": g[0], "f": g[3]} for k, g in GUIDES.items()}}, ensure_ascii=False)
     return f"""{head(
-        FULLNAME + " | Property adviser in Bali",
+        FULLNAME + " | Property advisor in Bali",
         "Message me about buying, building or renting out property in Bali, or take one of my free guides.",
         "/opportunities/")}
 <main class="wrap">
@@ -124,7 +124,7 @@ def link_page():
 <header class="me rise">
   <div class="pic"><img src="/vanessa.jpg" alt="{FULLNAME}" width="96" height="96"></div>
   <h1>{FULLNAME}</h1>
-  <p class="role">Property adviser &middot; Bali</p>
+  <p class="role">Property advisor &middot; Bali</p>
   <p class="line">I help you find and buy the right property in Bali.</p>
 </header>
 
