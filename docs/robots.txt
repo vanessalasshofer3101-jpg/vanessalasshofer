@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /g/
 
 Sitemap: https://vanessalasshofer.com/sitemap.xml
